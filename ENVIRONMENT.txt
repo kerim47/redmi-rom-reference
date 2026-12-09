@@ -1,0 +1,29 @@
+Python:
+Python 3.14.4
+
+MiUnlockTool Git remote:
+origin	https://github.com/offici5l/MiUnlockTool.git (fetch)
+origin	https://github.com/offici5l/MiUnlockTool.git (push)
+
+MiUnlockTool commit:
+43a80a8799030d785c848f397deea00c19ccd062
+
+MiUnlockTool çalışma ağacı:
+## main...origin/main
+?? MiUnlockTool/build/
+?? MiUnlockTool/src/miunlock.egg-info/
+
+Python venv pip freeze:
+certifi==2026.10.23
+charset-normalizer==3.5.2
+idna==3.20
+markdown-it-py==4.3.0
+mdurl==0.1.2
+migate==1.1.11
+miunlock @ file:///home/kerim/main_lab/codes/projects/redmi_rom/MiUnlockTool/MiUnlockTool
+pyaes==1.6.1
+Pygments==2.21.0
+qrcode==8.2
+requests==2.34.2
+rich==15.0.0
+urllib3==2.8.0

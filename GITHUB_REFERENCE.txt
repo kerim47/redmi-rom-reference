@@ -1,0 +1,3 @@
+Redmi ROM referans arşivi
+Büyük ROM ve IMG dosyaları arşive dahil değildir.
+MiUnlockTool Git geçmişi MiUnlockTool-git-history.tar.gz içindedir.

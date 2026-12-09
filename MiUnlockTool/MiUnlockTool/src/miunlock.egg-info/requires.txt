@@ -1,0 +1,2 @@
+migate>=1.1.11
+pyaes

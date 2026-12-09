@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: miunlock
+Version: 1.7.5
+Summary: Retrieve Xiaomi encryptData(token) to unlock bootloader
+Author: offici5l
+License-Expression: Apache-2.0
+Project-URL: Repository, https://github.com/MiForge/MiUnlockTool
+Keywords: xiaomi,miunlock,MiUnlockTool,bootloader,unlock,MIUI,HyperOS,Tools
+Classifier: Development Status :: 5 - Production/Stable
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.7
+Requires-Dist: migate>=1.1.11
+Requires-Dist: pyaes
